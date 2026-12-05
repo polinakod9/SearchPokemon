@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/pokeapi.png" alt="">
+        </div>
+    </header>
+    <form class="sort-form">
+        <h1>Sort By:</h1>
+        <div class="inputs">
+            <p>id: </p>
+             <input type="radio" name="sort" value="id" id="id" checked>
+             <p>name: </p>
+             <input type="radio" name="sort" value="name" id="name">
+              <p>hp: </p>
+             <input type="radio" name="sort" value="hp" id="hp">
+             <p>attack: </p>
+             <input type="radio" name="sort" value="attack" id="attack">
+             <p>defence: </p>
+             <input type="radio" name="sort" value="defense" id="defense">
+        </div>
+        <h1>Order:</h1>
+        <div class="inputs">
+            <p>from smallest to bigest: </p>
+             <input type="radio" name="order" value="upsc" id="upsc" checked>
+             <p>from bigest to smallest: </p>
+             <input type="radio" name="order" value="desc" id="desc">
+        </div>
+    </form>
+    <form id="filter-form">
+        <h4>Filter By:</h4>
+        <div class="search">
+            <label for="name-filter">name:</label>
+            <input type="text" name="name-filter" id="name-filter">
+        </div>
+        <div class="ranges">
+            <div class="hp-ranges">
+                <label for="hp-filter-from">hp from:</label>
+                <input type="range" name="hp-filter-from" id="hp-filter-from" min="10" max="250" value="10">
+                <label for="hp-filter-to">hp from:</label>
+                <input type="range" name="hp-filter-to" id="hp-filter-to" min="10" max="250" value="250">
+            </div>
+        </div>
+        <div class="attack">
+            <label for="attack-filter-from">attack from:</label>
+            <input type="range" name="attack-filter-from" id="attack-filter-from" min="5" max="130" value="10">
+            <label for="attack-filter-to">attack from:</label>
+            <input type="range" name="attack-filter-to" id="attack-filter-to" min="5" max="130" value="130">
+        </div>
+        <div class="defence">
+            <label for="defence-filter-from"> defence from:</label>
+            <input type="range" name="defence-filter-from" id="defence-filter-from" min="5" max="180" value="10">
+            <label for="defence-filter-to"> defence from:</label>
+            <input type="range" name="defence-filter-to" id="defence-filter-to" min="5" max="180" value="130">
+        </div>
+    </div>
+    <div class="types">
+        <label for="normal">normal: </label>
+        <input type="checkbox" name="type" value="normal" id="normal" checked>
+        <label for="fighting">fighting: </label>
+        <input type="checkbox" name="type" value="fighting" id="fighting" checked>
+        <label for="flying">flying: </label>
+        <input type="checkbox" name="type" value="flying" id="flying" checked>
+        <label for="poison">poison: </label>
+        <input type="checkbox" name="type" value="poison" id="poison" checked>
+        <label for="ground">ground: </label>
+        <input type="checkbox" name="type" value="ground" id="ground" checked>
+        <label for="rock">rock: </label>
+        <input type="checkbox" name="type" value="rock" id="rock" checked>
+        <label for="bug">bug: </label>
+        <input type="checkbox" name="type" value="bug" id="bug" checked>
+        <label for="ghost">ghost: </label>
+        <input type="checkbox" name="type" value="ghost" id="ghost" checked>
+        <label for="steel">steel: </label>
+        <input type="checkbox" name="type" value="steel" id="steel" checked>
+        <label for="fire">fire: </label>
+        <input type="checkbox" name="type" value="fire" id="fire" checked>
+        <label for="water">water: </label>
+        <input type="checkbox" name="type" value="water" id="water" checked>
+        <label for="grass">grass: </label>
+        <input type="checkbox" name="type" value="grass" id="grass" checked>
+        <label for="electric">electric: </label>
+        <input type="checkbox" name="type" value="electric" id="electric" checked>
+        <label for="psychic">psychic: </label>
+        <input type="checkbox" name="type" value="psychic" id="psychic" checked>
+        <label for="ice">ice: </label>
+        <input type="checkbox" name="type" value="ice" id="ice" checked>
+        <label for="dragon">dragon: </label>
+        <input type="checkbox" name="type" value="dragon" id="dragon" checked>
+        <label for="dark">dark: </label>
+        <input type="checkbox" name="type" value="dark" id="dark" checked>
+        <label for="fairy">fairy: </label>
+        <input type="checkbox" name="type" value="fairy" id="fairy" checked>
+        <label for="unknown">unknown: </label>
+        <input type="checkbox" name="type" value="unknown" id="unknown" checked>
+        <label for="shadow">shadow: </label>
+        <input type="checkbox" name="type" value="shadow" id="shadow" checked>
+    </div>
+    <input type="submit" value="Apply filter" class="btn">
+    </form>
+    <main id="result">
+
+    </main>
+</body>
+</html>
